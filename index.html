@@ -736,6 +736,7 @@ article.cs[data-c="nova"] .cs-name em{background:linear-gradient(120deg,#f8ead2,
 article.cs[data-c="joel"]{--acc:#ff5a00}
 article.cs[data-c="joel"] .cs-name em{color:#ff5a00}
 </style>
+<style>.spark{width:.32em;height:.32em;border-radius:50%;background:currentColor;display:inline-block;vertical-align:.12em}.brand i:has(.spark){display:inline-flex}.xic{width:14px;height:14px;display:block;margin:auto}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ic-instagram" viewBox="0 0 120 120"><defs><linearGradient id="sinstagram-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe4ff" stop-opacity=".95"/><stop offset=".55" stop-color="#f27aa6" stop-opacity=".88"/><stop offset="1" stop-color="#b44cff" stop-opacity=".92"/></linearGradient>
@@ -868,7 +869,7 @@ article.cs[data-c="joel"] .cs-name em{color:#ff5a00}
 <span class="sprog" id="sprog" aria-hidden="true"></span>
 <nav class="top" aria-label="Principal">
   <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="Mafe, inicio">mafe<i aria-hidden="true">✦</i></a>
+    <a class="brand" href="#inicio" aria-label="Mafe, inicio">mafe<i aria-hidden="true"><i class="spark" aria-hidden="true"></i></i></a>
     <div class="nav-links">
       <a href="#sobre-mi" data-en="about">sobre mí</a>
       <a href="#trabajo" data-en="work">trabajo</a>
@@ -1030,7 +1031,7 @@ article.cs[data-c="joel"] .cs-name em{color:#ff5a00}
 
 <!-- CASE OVERLAY -->
 <div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
-  <div class="case-bar"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;max-width:1360px"><span class="crumb"><span data-en="work">trabajo</span> / <b id="caseTitle">SpanishVIP</b></span><button class="x" id="caseX" data-en="close ✕">cerrar ✕</button></div></div>
+  <div class="case-bar"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;max-width:1360px"><span class="crumb"><span data-en="work">trabajo</span> / <b id="caseTitle">SpanishVIP</b></span><button class="x" id="caseX" data-en="close">cerrar</button></div></div>
 
   <article class="cs wrap" data-c="vip" id="cs-vip" hidden>
     <h2 class="cs-name">Spanish<em>VIP</em></h2>
@@ -1266,7 +1267,7 @@ article.cs[data-c="joel"] .cs-name em{color:#ff5a00}
 <div class="peek" id="peek" aria-hidden="true"><div class="f-back"></div><img alt=""><img alt=""><img alt=""><div class="f-front"><b id="pkT"></b><small id="pkM"></small></div></div>
 <div class="dvbox" id="dvBox" role="dialog" aria-modal="true" aria-labelledby="dvT" hidden>
   <div class="dv-card">
-    <div class="dv-head"><b id="dvT"></b><button class="x" id="dvX" aria-label="Cerrar">✕</button></div>
+    <div class="dv-head"><b id="dvT"></b><button class="x" id="dvX" aria-label="Cerrar"><svg class="xic" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
     <div class="dv-chips" id="dvChips" role="tablist"></div>
     <div class="dv-stage"><button class="dv-nav dv-l" id="dvPrev" aria-label="Anterior">‹</button><figure class="dv-paper" id="dvPaper"><img id="dvImg" alt=""></figure><button class="dv-nav dv-r" id="dvNext" aria-label="Siguiente">›</button></div>
     <p class="dv-cap" id="dvCap"></p>
@@ -1466,7 +1467,7 @@ article.cs[data-c="joel"] .cs-name em{color:#ff5a00}
   /* ---- band ---- */
   const bandW={es:['community management','creación de contenido','branding','diseño de producto','dirección de arte','copywriting','diseño web','edición de reels','outreach'],en:['community management','content creation','branding','product design','art direction','copywriting','web design','reel editing','outreach']};
   const starC=['#f27aa6','#efe4ff','#b7a4ff','#d9a8ff','#f6cfe0','#f27aa6','#efe4ff','#b7a4ff','#d9a8ff'];
-  function band(){const u=bandW[lang].map((w,i)=>'<span class="it">'+w+'</span><span class="it st" style="color:'+starC[i]+'">✦</span>').join('');$('#band').innerHTML=u+u;}
+  function band(){const u=bandW[lang].map((w,i)=>'<span class="it">'+w+'</span><span class="it st" style="color:'+starC[i]+'"><i class="spark" aria-hidden="true"></i></span>').join('');$('#band').innerHTML=u+u;}
   band();
 
   const ctag=$('#ctag');
@@ -1590,7 +1591,7 @@ article.cs[data-c="joel"] .cs-name em{color:#ff5a00}
   const svcs=$$('#svcList .svc'),tl=$('#ticketList'),wa=$('#waBtn');
   function renderTicket(){
     const names=svcs.filter(s=>s.getAttribute('aria-pressed')==='true').map(s=>s.querySelector('b').textContent);
-    tl.innerHTML=names.length?names.map(n=>'<li><span>'+n+'</span><span>✓</span></li>').join(''):'<li class="empty">'+(lang==='en'?'Nothing yet. Pick a service.':'Aún nada. Elige un servicio.')+'</li>';
+    tl.innerHTML=names.length?names.map(n=>'<li><span>'+n+'</span><span><svg class="xic" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>').join(''):'<li class="empty">'+(lang==='en'?'Nothing yet. Pick a service.':'Aún nada. Elige un servicio.')+'</li>';
     $('#ticketCount').textContent=names.length;
     const msg=(lang==='en'?'Hi Mafe! I saw your portfolio and I\'m interested in: ':'¡Hola Mafe! Vi tu portafolio y me interesa: ')+(names.length?names.join(', '):(lang==='en'?'working with you':'trabajar contigo'));
     wa.href='https://wa.me/573006745362?text='+encodeURIComponent(msg);
@@ -1616,7 +1617,7 @@ article.cs[data-c="joel"] .cs-name em{color:#ff5a00}
     if(!reduce)setInterval(()=>{if(vis&&!touched&&!document.hidden)show(1-cur);},4200);})();
   /* ---- footer: the sign-off fades up when it comes into view ---- */
   function splitThanks(t){const el=$('#thanks');el.setAttribute('aria-label',t);let i=0;
-    el.innerHTML=t.split(' ').map(w=>'<span class="w" aria-hidden="true">'+[...w].map(c=>'<span class="l" style="--i:'+(i++)+'">'+c+'</span>').join('')+'</span>').join(' ')+'<span class="star" aria-hidden="true">✦</span>';}
+    el.innerHTML=t.split(' ').map(w=>'<span class="w" aria-hidden="true">'+[...w].map(c=>'<span class="l" style="--i:'+(i++)+'">'+c+'</span>').join('')+'</span>').join(' ')+'<span class="star" aria-hidden="true"><i class="spark" aria-hidden="true"></i></span>';}
   splitThanks($('#thanks').dataset.es);
   // letters near the cursor lift and grow a little, like the hero word
   $('#thanks').addEventListener('pointermove',e=>{if(!fine||reduce)return;const el=$('#thanks');el.classList.add('hov');
@@ -1693,7 +1694,7 @@ article.cs[data-c="joel"] .cs-name em{color:#ff5a00}
 <script>
 { // mesa de campaña: tap a piece to see it big, arrows to move inside the same block
   const box=document.createElement('div');box.className='mzbox';box.hidden=true;box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
-  box.innerHTML='<button id="mzX" aria-label="Close">✕</button><button id="mzP" aria-label="Previous">‹</button><img alt=""><button id="mzN" aria-label="Next">›</button>';
+  box.innerHTML='<button id="mzX" aria-label="Close"><svg class="xic" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><button id="mzP" aria-label="Previous">‹</button><img alt=""><button id="mzN" aria-label="Next">›</button>';
   document.body.appendChild(box);
   const im=box.querySelector('img');let list=[],at=0,back=null;
   const show=()=>{const i=list[at].querySelector('img');im.src=i.currentSrc||i.src;im.alt=i.alt;};

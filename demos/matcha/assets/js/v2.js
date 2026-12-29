@@ -338,7 +338,7 @@
     const v = id => $("#" + id).value.trim();
     const lines = cart.map(l => `• ${l.q} × ${items[l.i].n}${l.opts.length ? " (" + l.opts.join(", ") + ")" : ""}: ${money(lineTotal(l))}`).join("\n");
     const ent = mode === "domicilio" ? `Domicilio a: ${v("c-a")}${v("c-b") ? ", " + v("c-b") : ""}` : "Recojo en el bar (Cra. 58 #82-16)";
-    const txt = `Hola Cloud Matcha 💚 Quiero hacer este pedido:\n${lines}\nTotal productos: ${money(sum())}\n${ent}\nNombre: ${v("c-n")} · Cel: ${v("c-t")}${v("c-o") ? "\nNotas: " + v("c-o") : ""}`;
+    const txt = `Hola Cloud Matcha, quiero hacer este pedido:\n${lines}\nTotal productos: ${money(sum())}\n${ent}\nNombre: ${v("c-n")} · Cel: ${v("c-t")}${v("c-o") ? "\nNotas: " + v("c-o") : ""}`;
     const m = $("#c-msg");
     m.innerHTML = `<p class="cart__demo"><b>Demo: no se envió nada.</b> En el sitio real este botón abre WhatsApp de Cloud Matcha con el pedido ya escrito:</p><div class="bubble">${esc(txt).replace(/\n/g, "<br>")}</div>`;
     m.hidden = false; m.scrollIntoView({ block: "nearest", behavior: reduce ? "auto" : "smooth" });
